@@ -2,6 +2,8 @@ Examples are reproduced from the first examples in [Drawing graphs with _dot_](h
 
 ## 1
 
-Code: [basic.ex](examples/basic.ex)
+Code: [basic.ex](../blob/master/examples/basic.ex)
 
-Dot: [basic.dot](examples/basic.dot)
+Dot: [basic.dot](../blob/master/examples/basic.dot)
+
+Result: ![basic.pdf](../blob/master/examples/basic.pdf)
