@@ -6,4 +6,13 @@ Elixir code: [basic.ex](../blob/master/examples/basic.ex)
 
 Dot code: [basic.dot](../blob/master/examples/basic.dot)
 
-Output: ![basic.pdf](../blob/master/examples/basic.pdf)
+Output: [basic.pdf](../blob/master/examples/basic.pdf)
+
+
+# 2
+
+Elixir code: [shapes.ex](../blob/master/examples/shapes.ex)
+
+Dot code: [shapes.dot](../blob/master/examples/shapes.dot)
+
+Output: [shapes.pdf](../blob/master/examples/shapes.pdf)
