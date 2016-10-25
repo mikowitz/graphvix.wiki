@@ -6,4 +6,4 @@ Code: [basic.ex](../blob/master/examples/basic.ex)
 
 Dot: [basic.dot](../blob/master/examples/basic.dot)
 
-Result: ![basic.pdf](../blob/master/examples/basic.pdf)
+Result: ![basic.pdf](../blob/graph-level-settings/examples/basic.pdf)
