@@ -16,3 +16,11 @@ Elixir code: [shapes.ex](../blob/master/examples/shapes.ex)
 Dot code: [shapes.dot](../blob/master/examples/shapes.dot)
 
 Output: [shapes.pdf](../blob/master/examples/shapes.pdf)
+
+# 3
+
+Elixir code: [shapes.ex](../blob/master/examples/structs.ex)
+
+Dot code: [shapes.dot](../blob/master/examples/structs.dot)
+
+Output: [shapes.pdf](../blob/master/examples/structs.pdf)
