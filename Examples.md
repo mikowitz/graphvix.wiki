@@ -19,8 +19,8 @@ Output: [shapes.pdf](../blob/master/examples/shapes.pdf)
 
 # 3
 
-Elixir code: [shapes.ex](../blob/master/examples/structs.ex)
+Elixir code: [structs.ex](../blob/master/examples/structs.ex)
 
-Dot code: [shapes.dot](../blob/master/examples/structs.dot)
+Dot code: [structs.dot](../blob/master/examples/structs.dot)
 
-Output: [shapes.pdf](../blob/master/examples/structs.pdf)
+Output: [structs.pdf](../blob/master/examples/structs.pdf)
