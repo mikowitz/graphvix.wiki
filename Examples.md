@@ -24,3 +24,11 @@ Elixir code: [structs.ex](../blob/master/examples/structs.ex)
 Dot code: [structs.dot](../blob/master/examples/structs.dot)
 
 Output: [structs.pdf](../blob/master/examples/structs.pdf)
+
+# 3
+
+Elixir code: [html_records.ex](../blob/master/examples/html_reconds.ex)
+
+Dot code: [html_records.dot](../blob/master/examples/html_records.dot)
+
+Output: [html_records.pdf](../blob/master/examples/html_records.pdf)
