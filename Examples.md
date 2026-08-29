@@ -1,4 +1,4 @@
-Examples are taken from the first pages of [Drawing graphs with _dot_](http://graphviz.org/Documentation/dotguide.pdf)
+Examples are taken from the first pages of [Drawing graphs with _dot_](https://www.graphviz.org/pdf/dotguide.pdf)
 
 # 1
 
